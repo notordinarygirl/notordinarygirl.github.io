@@ -6,7 +6,7 @@
 
 ## Who We Are
 
-Not Ordinary Girl is a mobile application that provides personalised nutritional guidance based on menstrual cycle phases. For any privacy-related questions, contact us at: **notordinarygirl.app@gmail.com**
+Not Ordinary Girl is a mobile application that provides personalised nutritional guidance based on menstrual cycle phases. For any privacy-related questions, contact us at: **not.ordinary.porsche.girl@gmail.com**
 
 ---
 
@@ -86,7 +86,7 @@ We have no control over and no access to this data.
 
 ## Children's Privacy
 
-Not Ordinary Girl is intended for users aged 13 and older. We do not knowingly collect data from children under 13. If you are a parent or guardian and believe your child has used this app, please contact us at notordinarygirl.app@gmail.com for guidance on removing the data from the device.
+Not Ordinary Girl is intended for users aged 13 and older. We do not knowingly collect data from children under 13. If you are a parent or guardian and believe your child has used this app, please contact us at not.ordinary.porsche.girl@gmail.com for guidance on removing the data from the device.
 
 ---
 
@@ -114,7 +114,7 @@ If we make material changes to this Privacy Policy, we will notify users via an 
 
 For any privacy-related questions or requests:
 
-📧 **notordinarygirl.app@gmail.com**
+📧 **not.ordinary.porsche.girl@gmail.com**
 
 ---
 
