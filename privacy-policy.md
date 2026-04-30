@@ -51,7 +51,7 @@ We do not sell, trade, rent, or share your personal data with any third party. S
 
 ## Push Notifications
 
-If you enable daily reminders, the app uses your device's local notification system. These notifications are generated entirely on-device and do not involve any external service. You can disable notifications at any time in the app's Settings or in your device's system settings.
+If you choose to enable daily reminders, the app uses your device's local notification system. These notifications are generated entirely on-device and do not involve any external service. Notifications remind you to view your daily meal recommendations based on your current cycle phase — they are informational and functional only. We do not send marketing, promotional, or third-party notifications of any kind. You can disable notifications at any time in the app's Settings or in your device's system settings.
 
 ---
 
