@@ -43,11 +43,9 @@ All data you enter is stored locally on your device only. We do not collect, sto
 
 ---
 
-## Purchases
+## Purchase and Refunds
 
-Not Ordinary Girl is available as a one-time purchase through the Apple App Store or Google Play Store. All purchases are final and processed by Apple or Google, subject to their respective refund policies. We do not process payments directly.
-
-If you lose access to the App due to a device change or technical issue, contact us at **not.ordinary.porsche.girl@gmail.com** and we will assist you.
+Not Ordinary Girl is available as a one-time paid download. There are no subscriptions, recurring charges, or hidden in-app purchases. Refunds are handled exclusively in accordance with the refund policies of the platform through which you purchased the App — Apple App Store or Google Play Store. We do not process or offer independent refunds outside of these platforms. If you believe you are entitled to a refund, please contact Apple or Google directly through their standard support channels.
 
 ---
 
